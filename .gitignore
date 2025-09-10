@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+.envrc
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local runtime/state
+*.log
+*.sqlite*
